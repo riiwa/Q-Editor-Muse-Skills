@@ -1,0 +1,935 @@
+{
+  "total_files": 506,
+  "categories": {
+    "WOOSH": {
+      "description": "Whooshes, swooshes e whips. Use em cortes secos, swipes, pans e entradas/saídas de overlay.",
+      "use_cases": [
+        "cut",
+        "swipe_in",
+        "swipe_out",
+        "overlay_enter",
+        "scene_change"
+      ],
+      "files": [
+        "01_woosh/woosh-03-e6aa.wav",
+        "01_woosh/woosh-air-ambient-woosh-18f5.wav",
+        "01_woosh/woosh-angelic-reward-2-fe88.wav",
+        "01_woosh/woosh-aura-woosh-01-ac37.wav",
+        "01_woosh/woosh-aura-woosh-02-flat1-f234.wav",
+        "01_woosh/woosh-christmas-ui-menu-bell-839d.wav",
+        "01_woosh/woosh-cinematic-big-whoosh-i-3f59.wav",
+        "01_woosh/woosh-detente-2-9654.wav",
+        "01_woosh/woosh-el-synthefx-whoosh-06-cd38.wav",
+        "01_woosh/woosh-energy-swoosh-ddab.wav",
+        "01_woosh/woosh-fast-whoosh-118248-d564.wav",
+        "01_woosh/woosh-flat1-2ac9.wav",
+        "01_woosh/woosh-futuristic-reveal-flat-6b24.wav",
+        "01_woosh/woosh-futuristic-swell-flat1-e9dd.wav",
+        "01_woosh/woosh-game-booster-2-flat1-f07a.wav",
+        "01_woosh/woosh-heart-of-magic-04-a823.wav",
+        "01_woosh/woosh-heavy-whoosh-446f.wav",
+        "01_woosh/woosh-inverted-woosh-1-4642.wav",
+        "01_woosh/woosh-ma-beison-motion-whoos-0e86.wav",
+        "01_woosh/woosh-ma-beison-motion-whoos-32d8.wav",
+        "01_woosh/woosh-ma-beison-motion-whoos-5550.wav",
+        "01_woosh/woosh-ma-beison-motion-whoos-5ad2.wav",
+        "01_woosh/woosh-ma-beison-motion-whoos-6074.wav",
+        "01_woosh/woosh-ma-kokerac-short-whoos-a0a8.wav",
+        "01_woosh/woosh-ma-kokerac-short-whoos-a6ca.wav",
+        "01_woosh/woosh-magic-shimmer-beam-02-c3f2.wav",
+        "01_woosh/woosh-mobile-game-ui-soft-tr-003e.wav",
+        "01_woosh/woosh-ocean-game-ui-holograp-53b0.wav",
+        "01_woosh/woosh-quick-swhooshing-noise-80898-e03b.wav",
+        "01_woosh/woosh-slice-woosh-e021.wav",
+        "01_woosh/woosh-smooth-woosh-f62a.wav",
+        "01_woosh/woosh-swoosh-2-6393.wav",
+        "01_woosh/woosh-swoosh-2-8fd2.wav",
+        "01_woosh/woosh-swoosh-26-411b.wav",
+        "01_woosh/woosh-whipwhoosh-f6b9.wav",
+        "01_woosh/woosh-whoosh-bang-impact-96da.wav",
+        "01_woosh/woosh-whoosh-bang-stealth-f81a.wav",
+        "01_woosh/woosh-whoosh-fire-fdb9.wav",
+        "01_woosh/woosh-whoosh-light-short-daea.wav",
+        "01_woosh/woosh-whoosh-organic-1-b30f.wav",
+        "01_woosh/woosh-whoosh-organic-3-c74d.wav",
+        "01_woosh/woosh-whoosh-swish-high-fast-01-62ba.wav",
+        "01_woosh/woosh-whoosh-swish-high-fast-02-a4be.wav",
+        "01_woosh/woosh-whoosh-swish-high-fast-03-64e5.wav",
+        "01_woosh/woosh-whoosh-swish-small-04-79f4.wav"
+      ],
+      "count": 45,
+      "duration_ms_avg": 1465
+    },
+    "CLICK": {
+      "description": "Cliques de UI, botões e taps. Use em CTAs, checklist e toques.",
+      "use_cases": [
+        "ui",
+        "cta",
+        "checklist",
+        "button"
+      ],
+      "files": [
+        "02_click/click-button-10-7dbb.wav",
+        "02_click/click-button-3-ed3b.wav",
+        "02_click/click-button-7-489b.wav",
+        "02_click/click-button-8-7c7c.wav",
+        "02_click/click-button-cursor-select-1-67ce.wav",
+        "02_click/click-button-cursor-select-2-a96d.wav",
+        "02_click/click-button-cursor-select-3-6bca.wav",
+        "02_click/click-button-cursor-select-4-71e0.wav",
+        "02_click/click-correct-approve-button-1-6b9b.wav",
+        "02_click/click-correct-approve-button-5-d4ec.wav",
+        "02_click/click-correct-approve-button-6-420b.wav",
+        "02_click/click-correct-approve-button-7-bb76.wav",
+        "02_click/click-correct-approve-button-9-206c.wav",
+        "02_click/click-error-button-message-negativ-084d.wav",
+        "02_click/click-error-button-message-negativ-5944.wav",
+        "02_click/click-error-button-message-negativ-cbf9.wav",
+        "02_click/click-error-button-message-negativ-de53.wav",
+        "02_click/click-granular-button-select-10-9579.wav",
+        "02_click/click-granular-button-select-14-9676.wav",
+        "02_click/click-granular-button-select-18-ee51.wav",
+        "02_click/click-granular-button-select-19-0b19.wav",
+        "02_click/click-granular-button-select-20-5907.wav",
+        "02_click/click-granular-button-select-9-afcb.wav",
+        "02_click/click-magnetic-button-1-1b8b.wav",
+        "02_click/click-magnetic-button-10-bed5.wav",
+        "02_click/click-magnetic-button-13-9416.wav",
+        "02_click/click-magnetic-button-2-9748.wav",
+        "02_click/click-magnetic-button-3-d9f7.wav",
+        "02_click/click-magnetic-button-7-f2f2.wav",
+        "02_click/click-metalic-click-3-7581.wav",
+        "02_click/click-pop-up-1-8cee.wav",
+        "02_click/click-pop-up-2-5233.wav",
+        "02_click/click-pop-up-3-3e87.wav",
+        "02_click/click-pop-up-5-e1b6.wav",
+        "02_click/click-switch-click-60b1.wav"
+      ],
+      "count": 35,
+      "duration_ms_avg": 736
+    },
+    "DIGITAL": {
+      "description": "Impactos digitais e de interface. Use em overlays digitais e tech reveal.",
+      "use_cases": [
+        "ui_transition",
+        "digital_overlay",
+        "tech",
+        "swipe"
+      ],
+      "files": [
+        "03_digital/digital-button-click-3336.wav",
+        "03_digital/digital-click-mouse-75cc.wav",
+        "03_digital/digital-click1-ce8c.wav",
+        "03_digital/digital-click2-e484.wav",
+        "03_digital/digital-click3-16ce.wav",
+        "03_digital/digital-es-computer-keyboard-1-sfx-p-3829.wav",
+        "03_digital/digital-es-keyboard-typing-sfx-produ-fda1.wav",
+        "03_digital/digital-laser-02-635f.wav",
+        "03_digital/digital-laser-03-ea9f.wav",
+        "03_digital/digital-laser-05-hot-1ade.wav",
+        "03_digital/digital-laser-ghost-404c.wav",
+        "03_digital/digital-ma-asak-sfx-scifiuis-8237.wav",
+        "03_digital/digital-ma-asak-sfx-scifiuis-f39f.wav",
+        "03_digital/digital-ma-originalsound-che-31cf.wav",
+        "03_digital/digital-pieza-teclado-mecanico-7c4e.wav",
+        "03_digital/digital-pieza-teclado-mecanico-c7f1.wav",
+        "03_digital/digital-typewriter-2-77b3.wav",
+        "03_digital/digital-typewriter-3-4fbf.wav",
+        "03_digital/digital-ui-sound-270349-515c.wav",
+        "03_digital/digital-ui-whoosh-32d2.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 1029
+    },
+    "TRANSIÇÃO": {
+      "description": "Transições genéricas. Use entre cenas e em viradas de bloco.",
+      "use_cases": [
+        "transition",
+        "scene_change",
+        "act_transition"
+      ],
+      "files": [
+        "04_transicao/transicao-botanical-whoosh-1-53b4.wav",
+        "04_transicao/transicao-botanical-whoosh-3-f3b4.wav",
+        "04_transicao/transicao-botanical-whoosh-4-c0a6.wav",
+        "04_transicao/transicao-deep-mini-whoosh-1-2cf1.wav",
+        "04_transicao/transicao-deep-mini-whoosh-13-e1a6.wav",
+        "04_transicao/transicao-deeper-fx-whoosh-2-b8ab.wav",
+        "04_transicao/transicao-dj-4652.wav",
+        "04_transicao/transicao-musical-downlifters-1-4f4b.wav",
+        "04_transicao/transicao-musical-downlifters-2-db8c.wav",
+        "04_transicao/transicao-musical-downlifters-3-9b54.wav",
+        "04_transicao/transicao-musical-transition-risers-1-997a.wav",
+        "04_transicao/transicao-musical-transition-risers-2-18fc.wav",
+        "04_transicao/transicao-riser-3-665e.wav",
+        "04_transicao/transicao-riser-4-bab3.wav",
+        "04_transicao/transicao-riser-faster-3395.wav",
+        "04_transicao/transicao-riser-faster-spinner-0eb6.wav",
+        "04_transicao/transicao-riser-glitch-38fa.wav",
+        "04_transicao/transicao-riser-granular-1-9b99.wav",
+        "04_transicao/transicao-riser-granular-3-503a.wav",
+        "04_transicao/transicao-riser-musical-2-0dcf.wav",
+        "04_transicao/transicao-riser-second-support-4-0b62.wav",
+        "04_transicao/transicao-riser-spinner-3-0ecd.wav",
+        "04_transicao/transicao-sparkle-whoosh-2-2b9f.wav",
+        "04_transicao/transicao-sparkle-whoosh-3-b32b.wav",
+        "04_transicao/transicao-spinback-1-3c72.wav",
+        "04_transicao/transicao-spinback-3-6f5a.wav",
+        "04_transicao/transicao-spinback-4-bc8a.wav",
+        "04_transicao/transicao-transition-10-b9c3.wav",
+        "04_transicao/transicao-transition-11-fc81.wav",
+        "04_transicao/transicao-transition-2-9c14.wav"
+      ],
+      "count": 30,
+      "duration_ms_avg": 2155
+    },
+    "CAMERA": {
+      "description": "Cliques de obturador e flash. Use em revelação visual e foto de produto.",
+      "use_cases": [
+        "reveal",
+        "photo",
+        "product_shot",
+        "zoom_reveal"
+      ],
+      "files": [
+        "05_camera/camera-es-camera-shutter-1-sfx-prod-eaad.wav",
+        "05_camera/camera-ma-sbproductions-came-1cb6.wav",
+        "05_camera/camera-ma-sbproductions-came-8ef1.wav",
+        "05_camera/camera-ma-sbproductions-came-ca3d.wav",
+        "05_camera/camera-momo-camera-flash-basic-7a89.wav",
+        "05_camera/camera-shoot-0804.wav",
+        "05_camera/camera-shoot-a46f.wav",
+        "05_camera/camera-shutter-2-f5a8.wav",
+        "05_camera/camera-shutter-click-1133-bc5f.wav",
+        "05_camera/camera-shutter-sound-effect-f578.wav"
+      ],
+      "count": 10,
+      "duration_ms_avg": 339
+    },
+    "PLIM": {
+      "description": "Plims, sparkles e chimes. Use em destaque de números, checks e revelações positivas.",
+      "use_cases": [
+        "highlight",
+        "checklist",
+        "number_stat",
+        "notification"
+      ],
+      "files": [
+        "06_plim/plim-1-38d6.wav",
+        "06_plim/plim-10-b947.wav",
+        "06_plim/plim-7-b95b.wav",
+        "06_plim/plim-bells-1-downward-3648.wav",
+        "06_plim/plim-bells-1-upward-03-fbd2.wav",
+        "06_plim/plim-bells-1-upward-04-838e.wav",
+        "06_plim/plim-bells-2-upward-01-c61e.wav",
+        "06_plim/plim-classic-game-reward-01-2b86.wav",
+        "06_plim/plim-classic-game-reward-02-31f1.wav",
+        "06_plim/plim-classic-game-reward-03-1c6a.wav",
+        "06_plim/plim-drums-reward-a900.wav",
+        "06_plim/plim-slot-machine-win-01-a910.wav",
+        "06_plim/plim-slot-machine-win-02-fe2b.wav",
+        "06_plim/plim-sound-1-d064.wav",
+        "06_plim/plim-sound-10-72f4.wav",
+        "06_plim/plim-sound-12-9fc1.wav",
+        "06_plim/plim-strum-reward-01-2d9a.wav",
+        "06_plim/plim-strum-reward-03-875b.wav"
+      ],
+      "count": 18,
+      "duration_ms_avg": 1334
+    },
+    "RISER": {
+      "description": "Risers e build-ups. Use antes do hook e de grandes revelações.",
+      "use_cases": [
+        "hook_buildup",
+        "intro",
+        "before_reveal",
+        "tension"
+      ],
+      "files": [
+        "07_riser/riser-10-c4a1.wav",
+        "07_riser/riser-ese-quantum-riser-jc-classic-956e.wav",
+        "07_riser/riser-ese-quantum-riser-jc-detuned-ca41.wav",
+        "07_riser/riser-ese-quantum-riser-jc-epidemi-5e78.wav",
+        "07_riser/riser-ese-quantum-riser-jc-epidemi-e6de.wav",
+        "07_riser/riser-ese-quantum-riser-jc-long-lo-f351.wav",
+        "07_riser/riser-ese-quantum-riser-jc-mecca-d-a6a7.wav",
+        "07_riser/riser-ese-quantum-riser-jc-poison-adc7.wav",
+        "07_riser/riser-ese-quantum-riser-jc-riddle-24b9.wav",
+        "07_riser/riser-ese-quantum-riser-jc-riddle-5471.wav",
+        "07_riser/riser-ese-quantum-riser-jc-short-b-8fcc.wav",
+        "07_riser/riser-ese-quantum-riser-jc-thrille-6852.wav",
+        "07_riser/riser-ese-quantum-riser-jc-virus-d-986d.wav",
+        "07_riser/riser-ese-quantum-riser-kp-ambient-92d4.wav",
+        "07_riser/riser-ese-quantum-riser-kp-beam-ch-62b7.wav",
+        "07_riser/riser-ese-quantum-riser-kp-contrar-4fe1.wav",
+        "07_riser/riser-ese-quantum-riser-kp-distant-73fc.wav",
+        "07_riser/riser-ese-quantum-riser-kp-wind-ch-6bbd.wav",
+        "07_riser/riser-riser-7cbd.wav",
+        "07_riser/riser-riser1-4bb7.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 8571
+    },
+    "VARIAVEIS": {
+      "description": "SFX especiais diversos. Use caso a caso (épico, erro, ideia, censura).",
+      "use_cases": [
+        "special",
+        "epic_impact",
+        "error_moment",
+        "idea_moment"
+      ],
+      "files": [
+        "08_variaveis/variaveis-braaam-028-c503.wav",
+        "08_variaveis/variaveis-censorship-73a3.wav",
+        "08_variaveis/variaveis-digital-counting-9555.wav",
+        "08_variaveis/variaveis-good-idea-e176.wav",
+        "08_variaveis/variaveis-lol-2faa.wav",
+        "08_variaveis/variaveis-microsoft-windows-6eb4.wav",
+        "08_variaveis/variaveis-rubber-duck-27a5.wav",
+        "08_variaveis/variaveis-sub-impact-46d6.wav"
+      ],
+      "count": 8,
+      "duration_ms_avg": 2412
+    },
+    "AMBIENTE": {
+      "description": "Ambientes e atmosferas. Use em b-roll, intros e cenas de locação.",
+      "use_cases": [
+        "ambient",
+        "broll",
+        "intro",
+        "outdoor"
+      ],
+      "files": [
+        "09_ambiente/ambiente-ambience-nature-2-2e80.wav",
+        "09_ambiente/ambiente-ambience-nature-3-801d.wav",
+        "09_ambiente/ambiente-ambience-nature-7-c428.wav",
+        "09_ambiente/ambiente-atmo-bg-static-musical-1-2412.wav",
+        "09_ambiente/ambiente-atmo-bg-static-musical-12-7526.wav",
+        "09_ambiente/ambiente-atmo-bg-static-musical-14-98c5.wav",
+        "09_ambiente/ambiente-retro-radio-musical-bed5.wav",
+        "09_ambiente/ambiente-shimmer-sparkle-a90f.wav"
+      ],
+      "count": 8,
+      "duration_ms_avg": 19150
+    },
+    "CINEMATICA": {
+      "description": "Hits cinematográficos. Use em clímax, revelação dramática e CTA final.",
+      "use_cases": [
+        "impact",
+        "dramatic_reveal",
+        "cta",
+        "climax"
+      ],
+      "files": [
+        "10_cinematica/cinematica-bell-reverse-01-low-1685.wav",
+        "10_cinematica/cinematica-bell-reverse-02-sharp-45e5.wav",
+        "10_cinematica/cinematica-bell-reverse-03-gleam-41e3.wav",
+        "10_cinematica/cinematica-boom-1-3283.wav",
+        "10_cinematica/cinematica-cinematic-bass-boom-a93a.wav",
+        "10_cinematica/cinematica-cinematic-boom-hollow-45b9.wav",
+        "10_cinematica/cinematica-cinematic-boom-long-f3df.wav",
+        "10_cinematica/cinematica-cinematic-boom-medium-slow-ef89.wav",
+        "10_cinematica/cinematica-cinematic-boom-soft-2-3905.wav",
+        "10_cinematica/cinematica-cinematic-impact-a3ea.wav",
+        "10_cinematica/cinematica-cinematic-impact-horror-4b3f.wav",
+        "10_cinematica/cinematica-evolve-riser-robo-drums-5aef.wav",
+        "10_cinematica/cinematica-evolve-riser-robo-drums-aac4.wav",
+        "10_cinematica/cinematica-heavy-transition-main-frame-a9ba.wav",
+        "10_cinematica/cinematica-heavy-transition-main-frame-ec45.wav",
+        "10_cinematica/cinematica-hit-scifi-speed-race-5c53.wav",
+        "10_cinematica/cinematica-impact-cristal-55a6.wav",
+        "10_cinematica/cinematica-riser-11-19d6.wav",
+        "10_cinematica/cinematica-riser-8-9449.wav",
+        "10_cinematica/cinematica-riser-dark-3b29.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 3357
+    },
+    "ROLAGEM": {
+      "description": "Rolagem e engrenagem. Use em listas, contagens e progressão.",
+      "use_cases": [
+        "list_scroll",
+        "count_up",
+        "progress",
+        "mechanism"
+      ],
+      "files": [
+        "11_rolagem/rolagem-bike-chain-c738.wav",
+        "11_rolagem/rolagem-correct-sfx-a2d8.wav",
+        "11_rolagem/rolagem-el-11-rolagem-179ff54b-a4f1.wav",
+        "11_rolagem/rolagem-gears-35c6.wav",
+        "11_rolagem/rolagem-momo-spin-b17b.wav",
+        "11_rolagem/rolagem-rotary-button-2e06.wav"
+      ],
+      "count": 6,
+      "duration_ms_avg": 2835
+    },
+    "GLITCH": {
+      "description": "Glitches e interferência. Use em pattern interrupt e virada de narrativa.",
+      "use_cases": [
+        "glitch_transition",
+        "problem_moment",
+        "pattern_interrupt"
+      ],
+      "files": [
+        "12_glitch/glitch-1-1367.wav",
+        "12_glitch/glitch-1-f35e.wav",
+        "12_glitch/glitch-15-f5f4.wav",
+        "12_glitch/glitch-19-a66c.wav",
+        "12_glitch/glitch-2-d1ea.wav",
+        "12_glitch/glitch-2-fe23.wav",
+        "12_glitch/glitch-3-7de1.wav",
+        "12_glitch/glitch-32-acb3.wav",
+        "12_glitch/glitch-digital-tv-glitch-1-dd08.wav",
+        "12_glitch/glitch-digital-tv-glitch-2-abc6.wav",
+        "12_glitch/glitch-digital-tv-glitch-3-e444.wav",
+        "12_glitch/glitch-electricidad-1-6b4d.wav",
+        "12_glitch/glitch-elementing-glitch-1-8166.wav",
+        "12_glitch/glitch-error-404-966b.wav",
+        "12_glitch/glitch-fast-glitch-1-6010.wav",
+        "12_glitch/glitch-fast-glitch-2-96c3.wav",
+        "12_glitch/glitch-flicker-text-11-cc92.wav",
+        "12_glitch/glitch-flicker-text-14-a718.wav",
+        "12_glitch/glitch-flicker-text-17-ee76.wav",
+        "12_glitch/glitch-momo-glitch-1-399a.wav",
+        "12_glitch/glitch-momo-glitch-2-a27b.wav",
+        "12_glitch/glitch-momo-glitch-3-77a4.wav",
+        "12_glitch/glitch-scan-flicker-text-3-b0d6.wav",
+        "12_glitch/glitch-scan-flicker-text-6-2a76.wav",
+        "12_glitch/glitch-scan-flicker-text-7-08cb.wav"
+      ],
+      "count": 25,
+      "duration_ms_avg": 1064
+    },
+    "TECLADO": {
+      "description": "Digitação de teclado. Use em typing, dados e cena de trabalho.",
+      "use_cases": [
+        "typing",
+        "data_entry",
+        "work_scene",
+        "kinetic_text"
+      ],
+      "files": [
+        "13_teclado/teclado-typing-9087.wav",
+        "13_teclado/teclado-v1-enter-ccea.wav",
+        "13_teclado/teclado-v1-space-a2fa.wav",
+        "13_teclado/teclado-v1-typing-short-1-6c68.wav",
+        "13_teclado/teclado-v2-backspace-4282.wav",
+        "13_teclado/teclado-v2-enter-0e34.wav",
+        "13_teclado/teclado-v2-typing-enter-one-by-one-07c1.wav",
+        "13_teclado/teclado-v2-typing-normal-2-e2df.wav",
+        "13_teclado/teclado-v2-typing-one-by-one-ccff.wav",
+        "13_teclado/teclado-v4-backspace-2394.wav",
+        "13_teclado/teclado-v4-enter-b61a.wav",
+        "13_teclado/teclado-v4-type-delete-2-3b54.wav"
+      ],
+      "count": 12,
+      "duration_ms_avg": 522
+    },
+    "DINHEIRO": {
+      "description": "Caixa registradora e moedas. Use em valores, preço e resultado financeiro.",
+      "use_cases": [
+        "money_reveal",
+        "financial",
+        "savings",
+        "revenue"
+      ],
+      "files": [
+        "14_dinheiro/dinheiro-cash-register-2-727b.wav",
+        "14_dinheiro/dinheiro-cash-register-2-cbe7.wav",
+        "14_dinheiro/dinheiro-cash-register-3-2038.wav",
+        "14_dinheiro/dinheiro-cash-register-sound-3a51.wav",
+        "14_dinheiro/dinheiro-cash-register-sound-effect-b9b3.wav",
+        "14_dinheiro/dinheiro-coins-collect-jackpot-win-03-08c7.wav",
+        "14_dinheiro/dinheiro-momo-coin-944d.wav",
+        "14_dinheiro/dinheiro-money-d9c4.wav"
+      ],
+      "count": 8,
+      "duration_ms_avg": 1480
+    },
+    "ESTALO": {
+      "description": "Estalos e snaps curtos. Use em ritmo de corte e ênfase de palavra.",
+      "use_cases": [
+        "cut_accent",
+        "word_emphasis",
+        "rhythm"
+      ],
+      "files": [
+        "15_estalo/estalo-el-15-estalo-21c1d94c-2c03.wav",
+        "15_estalo/estalo-el-15-estalo-32cbc9d9-57f3.wav",
+        "15_estalo/estalo-estalo-7d75.wav",
+        "15_estalo/estalo-punch-4-9631.wav"
+      ],
+      "count": 4,
+      "duration_ms_avg": 385
+    },
+    "CONTAGEM": {
+      "description": "Tick-tock e countdown. Use antes de revelar estatística e em urgência.",
+      "use_cases": [
+        "countdown",
+        "number_reveal",
+        "stat",
+        "timer"
+      ],
+      "files": [
+        "16_contagem/contagem-clock-chime-bell-1-sfx-produ-9fda.wav",
+        "16_contagem/contagem-clock-chime-bell-10-sfx-prod-2623.wav",
+        "16_contagem/contagem-clock-chime-bell-10-sfx-prod-4389.wav",
+        "16_contagem/contagem-count-up-1-04bd.wav",
+        "16_contagem/contagem-count-up-2-dbd1.wav",
+        "16_contagem/contagem-count-up-3-f5ec.wav",
+        "16_contagem/contagem-countdown-list-numbers-2-6641.wav",
+        "16_contagem/contagem-countdown-list-numbers-3-ff1e.wav",
+        "16_contagem/contagem-countdown-list-numbers-5-46b8.wav",
+        "16_contagem/contagem-countdown-spin-numbers-1506.wav",
+        "16_contagem/contagem-digital-counting-01-32e9.wav",
+        "16_contagem/contagem-mini-list-one-shot-cf98.wav"
+      ],
+      "count": 12,
+      "duration_ms_avg": 2795
+    },
+    "POPS": {
+      "description": "Pops curtos e bolhas. Use em aparição de elementos e balões de texto.",
+      "use_cases": [
+        "overlay_appear",
+        "bubble",
+        "popup"
+      ],
+      "files": [
+        "17_pops/pops-bubble1-5-00f4.wav",
+        "17_pops/pops-bubble2-3-73b0.wav",
+        "17_pops/pops-bubble3-1-104f.wav",
+        "17_pops/pops-pop-ancho-1618.wav",
+        "17_pops/pops-pop-ancho-d5e2.wav",
+        "17_pops/pops-pop-cabezaso-83d3.wav",
+        "17_pops/pops-pop-clap-c6fd.wav",
+        "17_pops/pops-pop-clasico-1bcb.wav",
+        "17_pops/pops-pop-clean-bda4.wav",
+        "17_pops/pops-pop-importante-3-2273.wav",
+        "17_pops/pops-pop-standar-1-1182.wav",
+        "17_pops/pops-pop-standar-2-1e9b.wav",
+        "17_pops/pops-pop-standar-7-efa7.wav",
+        "17_pops/pops-pop-up-sound-effect-256-96ab.wav"
+      ],
+      "count": 14,
+      "duration_ms_avg": 403
+    },
+    "BOOM": {
+      "description": "Booms e bass drops. Use em drop dramático e explosão.",
+      "use_cases": [
+        "drop",
+        "explosion",
+        "dramatic_impact"
+      ],
+      "files": [
+        "18_boom/boom-ese-quantum-boom-jc-broken-d-cd3b.wav",
+        "18_boom/boom-ese-quantum-boom-jc-dynasty-3a4f.wav",
+        "18_boom/boom-ese-quantum-boom-jc-intercep-ea63.wav",
+        "18_boom/boom-ese-quantum-boom-jc-organic-ca40.wav",
+        "18_boom/boom-ese-quantum-boom-jc-ping-dis-bdc1.wav",
+        "18_boom/boom-ese-quantum-boom-jc-requiem-83ca.wav",
+        "18_boom/boom-ese-quantum-boom-jc-scortche-b34f.wav",
+        "18_boom/boom-ese-quantum-boom-jc-take-me-f228.wav",
+        "18_boom/boom-ese-quantum-boom-jc-the-deep-e16a.wav",
+        "18_boom/boom-ese-quantum-boom-kp-distant-7be0.wav",
+        "18_boom/boom-ese-quantum-boom-kp-textural-599e.wav",
+        "18_boom/boom-hits-version-1-bright-a-7463.wav",
+        "18_boom/boom-hits-version-2-cinemati-65eb.wav",
+        "18_boom/boom-hits-version-2b-cinemat-8eea.wav",
+        "18_boom/boom-hits-version-2c-snare-ed74.wav",
+        "18_boom/boom-hits-version-2d-snare-c-fcb3.wav",
+        "18_boom/boom-hits-version-2e-crash-7ebb.wav",
+        "18_boom/boom-hits-version-2e-spooky-79da.wav",
+        "18_boom/boom-hits-version-3-muffled-d8fc.wav",
+        "18_boom/boom-hits-version-5c-taiko-93a9.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 3832
+    },
+    "NOTIFICATION": {
+      "description": "Notificações e chimes de sucesso/erro. Use em feedback de UI.",
+      "use_cases": [
+        "notification",
+        "ui_feedback",
+        "success",
+        "error"
+      ],
+      "files": [
+        "19_notification/notification-alarm-1-5e45.wav",
+        "19_notification/notification-alarm-2-ac98.wav",
+        "19_notification/notification-alarm-3-cbb0.wav",
+        "19_notification/notification-alarma-base-9655.wav",
+        "19_notification/notification-alert-24d1.wav",
+        "19_notification/notification-alert-mgs-sound-sr-09a8.wav",
+        "19_notification/notification-alerta-impresion-1308.wav",
+        "19_notification/notification-alucinacion-eee4.wav",
+        "19_notification/notification-ba-dun-dun-sound-sr-de7d.wav",
+        "19_notification/notification-boxeo-133c.wav",
+        "19_notification/notification-confused-1ee7.wav",
+        "19_notification/notification-correcto-10d9.wav",
+        "19_notification/notification-ding-idea-bc30.wav",
+        "19_notification/notification-error-2-63ba.wav",
+        "19_notification/notification-meme-alerta-1ef9.wav",
+        "19_notification/notification-multimedia-683-sfx-producer-1c99.wav",
+        "19_notification/notification-multimedia-chime-12-sfx-prod-93ab.wav",
+        "19_notification/notification-multimedia-chime-35-sfx-prod-4e3c.wav",
+        "19_notification/notification-negative-failure-descending-d36e.wav",
+        "19_notification/notification-yay-29ed.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 1687
+    },
+    "DRUM": {
+      "description": "Batidas de bateria e percussão. Use em acento rítmico forte.",
+      "use_cases": [
+        "drum_hit",
+        "rhythm_accent",
+        "percussion"
+      ],
+      "files": [
+        "20_drum/drum-el-20-drum-12aedbae-821f.wav",
+        "20_drum/drum-el-20-drum-52d53607-d0f1.wav",
+        "20_drum/drum-el-20-drum-53c99826-ee0d.wav",
+        "20_drum/drum-el-20-drum-9530c832-6422.wav",
+        "20_drum/drum-el-20-drum-a0634375-8cb2.wav",
+        "20_drum/drum-el-20-drum-a0984126-7019.wav",
+        "20_drum/drum-el-20-drum-d45cfc15-38ce.wav",
+        "20_drum/drum-el-20-drum-f06655e5-9988.wav"
+      ],
+      "count": 8,
+      "duration_ms_avg": 983
+    },
+    "GLASS_BREAK": {
+      "description": "Vidro quebrando. Use em impacto destrutivo e plot twist.",
+      "use_cases": [
+        "shatter",
+        "break",
+        "destruction"
+      ],
+      "files": [
+        "21_glass-break/glass-break-08-short-a5d1.wav",
+        "21_glass-break/glass-break-10-light-68bc.wav",
+        "21_glass-break/glass-break-12-sharp-0ee2.wav",
+        "21_glass-break/glass-break-crash-with-glass-09cb.wav",
+        "21_glass-break/glass-break-momo-glass-c944.wav",
+        "21_glass-break/glass-break-vidrio-9a3e.wav"
+      ],
+      "count": 6,
+      "duration_ms_avg": 1195
+    },
+    "APPLAUSE": {
+      "description": "Aplausos e palmas. Use em celebração, conquista e ironia.",
+      "use_cases": [
+        "celebration",
+        "applause",
+        "victory"
+      ],
+      "files": [
+        "22_applause/applause-aplausos-2-ff09.wav",
+        "22_applause/applause-aplausos-fbb8.wav",
+        "22_applause/applause-cheer-1-836b.wav",
+        "22_applause/applause-cheer-1-be99.wav",
+        "22_applause/applause-cheer-2-4cff.wav",
+        "22_applause/applause-momo-crowd-buildup-856a.wav"
+      ],
+      "count": 6,
+      "duration_ms_avg": 7107
+    },
+    "HORROR": {
+      "description": "Stingers de terror e jump scares. Use em suspense e virada sombria.",
+      "use_cases": [
+        "horror",
+        "suspense",
+        "jump_scare"
+      ],
+      "files": [
+        "23_horror/horror-dark-scary-drone-cc9f.wav",
+        "23_horror/horror-ese-quantum-drone-jc-abandon-5e4f.wav",
+        "23_horror/horror-ese-quantum-drone-jc-at-peac-5d6a.wav",
+        "23_horror/horror-ese-quantum-drone-jc-cold-wa-b869.wav",
+        "23_horror/horror-ese-quantum-drone-jc-dark-si-02e2.wav",
+        "23_horror/horror-ese-quantum-drone-jc-euphori-4992.wav",
+        "23_horror/horror-ese-quantum-drone-jc-great-h-dcac.wav",
+        "23_horror/horror-ese-quantum-drone-kp-the-dee-3cbe.wav",
+        "23_horror/horror-ese-quantum-pulse-kp-clock-t-31e2.wav",
+        "23_horror/horror-pump-6bff.wav",
+        "23_horror/horror-wilhelm-asustado-bc94.wav",
+        "23_horror/horror-zombie-asustado-1-86c1.wav",
+        "23_horror/horror-zombie-asustado-2-aea3.wav",
+        "23_horror/horror-zombie-asustado-4-ca79.wav"
+      ],
+      "count": 14,
+      "duration_ms_avg": 4490
+    },
+    "FAIL": {
+      "description": "Sad trombone e fails de meme. Use em humor irônico e perda.",
+      "use_cases": [
+        "fail",
+        "negative_moment",
+        "meme"
+      ],
+      "files": [
+        "24_meme-fail/fail-2-hours-later-sound-sr-d343.wav",
+        "24_meme-fail/fail-among-us-impostor-slowed-bas-a577.wav",
+        "24_meme-fail/fail-cartoon-fart-f54b.wav",
+        "24_meme-fail/fail-discord-join-d788.wav",
+        "24_meme-fail/fail-el-24-meme-fail-045754ce-3846.wav",
+        "24_meme-fail/fail-el-24-meme-fail-432e5477-93fb.wav",
+        "24_meme-fail/fail-el-24-meme-fail-4450179f-4fa8.wav",
+        "24_meme-fail/fail-el-24-meme-fail-f9452da0-bdd1.wav",
+        "24_meme-fail/fail-fart-sound-effect-045a.wav",
+        "24_meme-fail/fail-trompeta-en-acenso-e36a.wav"
+      ],
+      "count": 10,
+      "duration_ms_avg": 1683
+    },
+    "MAGIC": {
+      "description": "Magia, sparkle e twinkle. Use em revelação mágica e transformação leve.",
+      "use_cases": [
+        "magic",
+        "sparkle",
+        "twinkle"
+      ],
+      "files": [
+        "25_magic/magic-granular-combo-1-d2de.wav",
+        "25_magic/magic-granular-combo-10-556b.wav",
+        "25_magic/magic-granular-combo-11-1435.wav",
+        "25_magic/magic-granular-glitch-texture-1-d8f7.wav",
+        "25_magic/magic-granular-glitch-texture-2-0b30.wav",
+        "25_magic/magic-granular-glitch-texture-7-cc69.wav",
+        "25_magic/magic-granular-transform-move-spla-ac72.wav",
+        "25_magic/magic-granular-transform-move-spla-dc48.wav",
+        "25_magic/magic-granular-transform-move-spla-e476.wav",
+        "25_magic/magic-number-code-granular-scan-1-19eb.wav"
+      ],
+      "count": 10,
+      "duration_ms_avg": 1716
+    },
+    "HEARTBEAT": {
+      "description": "Batimento cardíaco e pulso. Use em tensão rítmica e antecipação.",
+      "use_cases": [
+        "tension",
+        "anticipation",
+        "fear"
+      ],
+      "files": [
+        "26_heartbeat/heartbeat-el-26-heartbeat-59f6ed81-0bd0.wav",
+        "26_heartbeat/heartbeat-momo-heartbeat-c133.wav",
+        "26_heartbeat/heartbeat-progressive-slow-t-b7e4.wav",
+        "26_heartbeat/heartbeat-progressive-slow-t-d5fd.wav",
+        "26_heartbeat/heartbeat-progressive-slow-t-eef4.wav",
+        "26_heartbeat/heartbeat-slow-fd11.wav"
+      ],
+      "count": 6,
+      "duration_ms_avg": 4443
+    },
+    "IMPACT": {
+      "description": "Impactos curtos e socos pesados. Use em ênfase forte e entrada de elemento com peso.",
+      "use_cases": [
+        "emphasis",
+        "hit",
+        "heavy_entrance"
+      ],
+      "files": [
+        "27_impact-hit/impact-el-27-impact-hit-0eb5454c-28d3.wav",
+        "27_impact-hit/impact-el-27-impact-hit-48885dd5-c030.wav",
+        "27_impact-hit/impact-el-27-impact-hit-4d6ae26a-4c44.wav",
+        "27_impact-hit/impact-el-27-impact-hit-4f227ac5-befd.wav",
+        "27_impact-hit/impact-el-27-impact-hit-7649ab75-b3f4.wav",
+        "27_impact-hit/impact-el-27-impact-hit-7bc8eef4-d12c.wav",
+        "27_impact-hit/impact-el-27-impact-hit-8b6be70a-177f.wav",
+        "27_impact-hit/impact-el-27-impact-hit-996f767e-bdfa.wav",
+        "27_impact-hit/impact-el-27-impact-hit-ac92ab9c-465b.wav",
+        "27_impact-hit/impact-el-27-impact-hit-cd82b5c1-06e2.wav",
+        "27_impact-hit/impact-flyby-03-b893.wav",
+        "27_impact-hit/impact-flyby-07-4468.wav",
+        "27_impact-hit/impact-flyby-09-bd44.wav",
+        "27_impact-hit/impact-ric2-b310.wav",
+        "27_impact-hit/impact-sova1-5c6f.wav"
+      ],
+      "count": 15,
+      "duration_ms_avg": 764
+    },
+    "FOLEY": {
+      "description": "Foley: passos, papel, objetos e tecido. Use em realismo de cena e objeto aparecendo.",
+      "use_cases": [
+        "realism",
+        "object",
+        "hand_on_screen"
+      ],
+      "files": [
+        "28_foley/foley-camera-shutter-2-183c.wav",
+        "28_foley/foley-camera-shutter-b3ce.wav",
+        "28_foley/foley-coin-flip-spin-rotation-1-31b8.wav",
+        "28_foley/foley-coin-flip-spin-rotation-2-4cb1.wav",
+        "28_foley/foley-demolition-4ac4.wav",
+        "28_foley/foley-demolition-d581.wav",
+        "28_foley/foley-drop-04fa.wav",
+        "28_foley/foley-friction-f227.wav",
+        "28_foley/foley-friction-movement-transform-0ce8.wav",
+        "28_foley/foley-friction-movement-transform-8d2e.wav",
+        "28_foley/foley-friction-movement-transform-fc77.wav",
+        "28_foley/foley-lamination-6f2f.wav",
+        "28_foley/foley-liquido-1-bb91.wav",
+        "28_foley/foley-papel-11-7dcc.wav",
+        "28_foley/foley-papel-14-a3f3.wav",
+        "28_foley/foley-papel-4-273a.wav",
+        "28_foley/foley-paper-flip-1-23c8.wav",
+        "28_foley/foley-paper-flip-2-c632.wav",
+        "28_foley/foley-paper-texture-crunch-distort-57d5.wav",
+        "28_foley/foley-paper-texture-crunch-distort-731d.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 1202
+    },
+    "POWER": {
+      "description": "Power down/up, tape stop e rewind. Use em pausa dramática, freeze e retorno de energia.",
+      "use_cases": [
+        "freeze",
+        "pause",
+        "rewind",
+        "power_up"
+      ],
+      "files": [
+        "29_power-downup/power-1-sec-power-up-d75d.wav",
+        "29_power-downup/power-2-sec-power-up-2df6.wav",
+        "29_power-downup/power-down-ee5f.wav",
+        "29_power-downup/power-ese-quantum-downer-jc-amped-40ec.wav",
+        "29_power-downup/power-music-slow-down-7183.wav",
+        "29_power-downup/power-powerdown-0-5-sec-6f46.wav",
+        "29_power-downup/power-powerdown-2-sec-d9eb.wav",
+        "29_power-downup/power-up-1-071c.wav",
+        "29_power-downup/power-up-1-sec-08c5.wav",
+        "29_power-downup/power-up-2-24c5.wav",
+        "29_power-downup/power-up-2-sec-bb7c.wav",
+        "29_power-downup/power-up-3-sec-508b.wav"
+      ],
+      "count": 12,
+      "duration_ms_avg": 1975
+    },
+    "TRANSFORM": {
+      "description": "Transformações e morphs. Use em antes/depois e mudança de estado.",
+      "use_cases": [
+        "before_after",
+        "morph",
+        "state_change"
+      ],
+      "files": [
+        "30_transform/transform-flip-2-4327.wav",
+        "30_transform/transform-flip-4c50.wav",
+        "30_transform/transform-formation-55ff.wav",
+        "30_transform/transform-free-spiral-884a.wav",
+        "30_transform/transform-risers-d2f7.wav",
+        "30_transform/transform-shimmer-sparkle-glimmer-4e97.wav",
+        "30_transform/transform-sliding-count-8688.wav",
+        "30_transform/transform-speed-transform-9afb.wav",
+        "30_transform/transform-spin-rotation-flip-1-a631.wav",
+        "30_transform/transform-stretch-2-ea6b.wav"
+      ],
+      "count": 10,
+      "duration_ms_avg": 1729
+    },
+    "HUMAN": {
+      "description": "Vozes não verbais: respiração, suspiro, risada, hm. Use em reação e humanização.",
+      "use_cases": [
+        "reaction",
+        "humor",
+        "breath"
+      ],
+      "files": [
+        "31_human/human-bored-10af.wav",
+        "31_human/human-bowser-risa-1865.wav",
+        "31_human/human-cute-vocal-3191.wav",
+        "31_human/human-dio-risa-0bd7.wav",
+        "31_human/human-dio-risa-d50c.wav",
+        "31_human/human-evil-risa-c37d.wav",
+        "31_human/human-excited-2568.wav",
+        "31_human/human-hombre-negro-en-la-oscuridad-1090.wav",
+        "31_human/human-interesting-3f5a.wav",
+        "31_human/human-nervous-065f.wav",
+        "31_human/human-public-13c1.wav",
+        "31_human/human-tired-36f8.wav"
+      ],
+      "count": 12,
+      "duration_ms_avg": 1655
+    },
+    "CARTOON": {
+      "description": "Sons de desenho: boing, slide whistle, pop cômico. Use em humor e movimento exagerado.",
+      "use_cases": [
+        "humor",
+        "light_error",
+        "exaggerated_motion"
+      ],
+      "files": [
+        "32_cartoon/cartoon-blink-point-817c.wav",
+        "32_cartoon/cartoon-boing-2-a773.wav",
+        "32_cartoon/cartoon-boing-3-3f7a.wav",
+        "32_cartoon/cartoon-boing-8622.wav",
+        "32_cartoon/cartoon-bonk-6b24.wav",
+        "32_cartoon/cartoon-chomp-2bdb.wav",
+        "32_cartoon/cartoon-clock-b744.wav",
+        "32_cartoon/cartoon-coin-469f.wav",
+        "32_cartoon/cartoon-comic-expressions-a629.wav",
+        "32_cartoon/cartoon-crickets-99c0.wav",
+        "32_cartoon/cartoon-expressions-impact-d0b2.wav",
+        "32_cartoon/cartoon-flute-slide-1-0e67.wav",
+        "32_cartoon/cartoon-flute-slide-4-e0fc.wav",
+        "32_cartoon/cartoon-pop-2-1a60.wav",
+        "32_cartoon/cartoon-pop-3-4991.wav",
+        "32_cartoon/cartoon-running-5d92.wav",
+        "32_cartoon/cartoon-slide-up-3-caf1.wav",
+        "32_cartoon/cartoon-slide-up-4c20.wav",
+        "32_cartoon/cartoon-slip-0f43.wav",
+        "32_cartoon/cartoon-tiptoe-3ad4.wav"
+      ],
+      "count": 20,
+      "duration_ms_avg": 1155
+    },
+    "STINGER": {
+      "description": "Stingers musicais curtos. Use em fechamento de bloco, virada de tom e título.",
+      "use_cases": [
+        "block_close",
+        "tone_shift",
+        "title"
+      ],
+      "files": [
+        "33_stinger/stinger-el-33-stinger-050b9b58-a742.wav",
+        "33_stinger/stinger-el-33-stinger-0631f9d5-e144.wav",
+        "33_stinger/stinger-el-33-stinger-380d62b9-fdae.wav",
+        "33_stinger/stinger-el-33-stinger-4c455de7-ea3d.wav",
+        "33_stinger/stinger-fast-b-music-transition-1-23db.wav",
+        "33_stinger/stinger-fast-b-music-transition-2-39cb.wav",
+        "33_stinger/stinger-faster-b-music-transition-1-eb5f.wav",
+        "33_stinger/stinger-faster-b-music-transition-3-66f7.wav",
+        "33_stinger/stinger-long-b-music-transition-1-4d58.wav",
+        "33_stinger/stinger-long-b-music-transition-2-c85e.wav",
+        "33_stinger/stinger-longer-b-music-transition-1-0e68.wav",
+        "33_stinger/stinger-longer-b-music-transition-2-0ef7.wav"
+      ],
+      "count": 12,
+      "duration_ms_avg": 4191
+    },
+    "TENSION": {
+      "description": "Loops de tensão rítmica. Use sob a fala em suspense, problema e urgência.",
+      "use_cases": [
+        "suspense",
+        "problem",
+        "risk_countdown"
+      ],
+      "files": [
+        "34_tension-loop/tension-097-designed-loop-scene-rhyt-569e.wav",
+        "34_tension-loop/tension-098-designed-loop-scene-rhyt-3ec9.wav",
+        "34_tension-loop/tension-099-designed-loop-scene-rhyt-0749.wav",
+        "34_tension-loop/tension-100-designed-loop-scene-rhyt-9495.wav",
+        "34_tension-loop/tension-101-designed-loop-scene-rhyt-8424.wav",
+        "34_tension-loop/tension-102-designed-loop-scene-rhyt-2d76.wav",
+        "34_tension-loop/tension-103-designed-loop-scene-rhyt-bfae.wav",
+        "34_tension-loop/tension-105-designed-loop-scene-rhyt-e130.wav",
+        "34_tension-loop/tension-112-designed-loop-scene-rhyt-70e0.wav",
+        "34_tension-loop/tension-119-designed-loop-scene-rhyt-0739.wav"
+      ],
+      "count": 10,
+      "duration_ms_avg": 7500
+    }
+  }
+}

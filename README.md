@@ -76,10 +76,9 @@ each skill keeps its original one.
 | `rescue-tokens` | valorisa / Claude-Skills | MIT | https://github.com/valorisa/Claude-Skills |
 | `token-optimization` | valorisa / Claude-Skills | MIT | https://github.com/valorisa/Claude-Skills |
 | `video-editor-remotion` | gouveaero / claude-skills (also listed on SkillMD) | MIT | https://github.com/gouveaero/claude-skills · https://skillmd.com/skills/gouveaero/video-editor-remotion |
-| `autoclip` | Source unknown — verify before use (no source header in the installed copy) | Unknown | — |
+| `autoclip` | zhouxiaoka / autoclip | MIT | https://github.com/zhouxiaoka/autoclip |
 | `watch` | bradautomates / claude-video | MIT | https://github.com/bradautomates/claude-video |
 | `rea-video` | JuneYaooo / rea-video | Apache-2.0 | https://github.com/JuneYaooo/rea-video |
 | `shot-director` | AustinZ21 / cinematic-skills | MIT | https://github.com/AustinZ21/cinematic-skills |
 
-If you are the author of `autoclip` (or spot a wrong attribution above), please
-open an issue — attribution corrections are welcome.
+If you spot a wrong attribution above, please open an issue — attribution corrections are welcome.

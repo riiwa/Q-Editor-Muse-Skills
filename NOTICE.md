@@ -11,7 +11,7 @@ whole repo** — each skill keeps its original licence, listed below. See the
 | `rescue-tokens` | MIT (valorisa / Claude-Skills) |
 | `token-optimization` | MIT (valorisa / Claude-Skills) |
 | `video-editor-remotion` | MIT (gouveaero / claude-skills) |
-| `autoclip` | Unknown — no source or licence found in the installed copy. Verify before use; do not assume a licence. |
+| `autoclip` | MIT (zhouxiaoka / autoclip) |
 | `watch` | MIT (bradautomates / claude-video) |
 | `rea-video` | Apache-2.0 (JuneYaooo / rea-video) |
 | `shot-director` | MIT (AustinZ21 / cinematic-skills) |
